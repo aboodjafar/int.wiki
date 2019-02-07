@@ -1,3 +1,7 @@
+iptables -I INPUT -p tcp -m tcp --dport 80 -j ACCEPT
+service iptables save
+
+
 Ok so I will keep it short. 
 You can stop me anytime if you have any questions, I will be glad to answer.
 I am working as a Linux system Admin for quite some years now, started with RedHat Enterprise Linux version 6. Lately started working with 7.5 and 7.6 as well. 
